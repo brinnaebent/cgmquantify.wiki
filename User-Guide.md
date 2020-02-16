@@ -15,6 +15,8 @@ pandas, numpy, matplotlib, statsmodels, datetime
 If you have a Dexcom CGM, use the importdexcom function. (More import functions coming soon!). For all others, please import your data into a pandas dataframe with 3 columns: one column for glucose, another column for your datetime, and another column for the day. An example of how to do this is shown below in examples.
 ### Contributing to this project
 If you are interested in contributing to this project, open an Issue under "Contribution Request" and assign the current author (brinnaebent) to the Issue. 
+### Testing this project
+Pull the test_ subdirectory. Run either the .py or the .ipynb file. Expected results are located in the .ipynb file. 
 ### The functions currently available are:
 * importdexcom(filepath) - takes .csv file with Dexcom CGM formatting and turns it into a data frame, formats time
 * summary(data) - computes glucose summary statistics mean, median, minimum, maximum, first quartile, third quartile
