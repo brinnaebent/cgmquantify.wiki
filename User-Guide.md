@@ -1,7 +1,11 @@
 ## Installation Instructions:
 ### Option 1 (preferred because it will download all dependencies):
 pip install cgmquantify
-### Option 2 (plan on downloading dependencies yourself):
+
+### Option 2 (if Option 1 does not work- this can happen if your pip is not updated or your machine is older):
+pip install git+git://github.com/brinnaebent/cgmquantify.git
+
+### Option 3 (plan on downloading dependencies yourself):
 git clone https://github.com/brinnaebent/cgmquantify.git
 
 ## Using cgmquantify package:
