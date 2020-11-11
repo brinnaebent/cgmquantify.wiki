@@ -31,8 +31,9 @@ Pull the test_ subdirectory. Run either the .py or the .ipynb file. Expected res
 * TOR(data, sd=1, sr=5) - computes time outside range (range in standard deviations from mean, default = 1). sr is the sampling rate inverse in minutes of the CGM (default is the Dexcom -> 5 minutes)
 * TIR(data, sd=1, sr=5) - computes time inside range (range in standard deviations from mean, default = 1). sr is the sampling rate inverse in minutes of the CGM (default is the Dexcom -> 5 minutes)
 * POR(data, sd=1, sr=5) - computes percent of time outside range (range in standard deviations from mean, default = 1). sr is the sampling rate inverse in minutes of the CGM (default is the Dexcom -> 5 minutes)
-* MAGE(data, sd=1) -  computes the mean amplitude of glycemic excursions, glycemic excursions indicated by standard deviation, default = 1
-* MAGN(data, sd=1) - computes the mean amplitude of normal glucose, glycemic excursions indicated by standard deviation, default = 1
+* MGE(data, sd=1) -  computes the mean of glycemic excursions, glycemic excursions indicated by standard deviation, default = 1
+* MGN(data, sd=1) - computes the mean of normal glucose, glycemic excursions indicated by standard deviation, default = 1
+* MAGE(data, std=1) -  computes the mean amplitude of glycemic excursions, glycemic excursions indicated by standard deviation, default = 1; calculation following Baghurst's algorithm for MAGE
 * J_index(data) - computes the glycemic variability metric, J-index
 * LBGI(data) - computes glycemic variability metric low blood glucose index
 * HBGI(data) - computes glycemic variability metric high blood glucose index
